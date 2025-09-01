@@ -1,0 +1,65 @@
+.Test{
+    padding-top: 130px;
+    background: #F4F6FC;
+}
+
+
+.testimonials h3{
+
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 58px;
+    font-family: "Poppins", sans-serif;
+    
+}
+.testimonials p{
+
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+
+
+}
+
+.main-tee{
+    display: flex;
+    gap: 0 20px;
+}
+
+.main-tee h3{
+    font-size: 32px;
+    line-height: 48px;
+    font-weight: 500;
+}
+
+/* buton one click */
+
+.next{
+    height: 30px;
+    width: 80px;
+    text-align: center;
+    background: #5fd8ac;
+    border-radius: 10px;
+    line-height: 20px;
+    position: absolute;
+    bottom: 0;
+}
+.prev
+{
+    height: 30px;
+    width: 80px;
+    text-align: center;
+    background: #5fd8ac;
+    border-radius: 10px;
+    line-height: 20px;
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+}
+.next{
+    right: 0;
+}
+.prev{
+    right: 100px;
+}

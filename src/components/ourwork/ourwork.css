@@ -1,0 +1,89 @@
+.aa{
+    padding-top: 64px;
+}
+
+
+.aa .c-1{
+    position: relative;
+}
+.aa .c-1::after{
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 50%;
+    background: hsla(238, 50%, 22%, 0.647);
+    left: 0;
+    top: 0;
+    transition: 0.5s;
+}
+.aa .c-1:hover::after{
+    width: 100%;
+}
+ .c-1-a h3{
+    position: absolute;
+    left: 70px;
+    bottom: 35%;
+  color: #fffffff4;
+  font-size: 24px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  line-height: 36px;
+  z-index: 2;
+  opacity: 0;
+
+ }
+ .c-1-a p{
+    position: absolute;
+    left: 70px;
+    bottom: 23%;
+  color: #ffffffb0;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  line-height: 28px !important;
+  z-index: 2;
+  opacity: 0;
+ }
+ .c-1:hover .c-1-a h3{
+    opacity: 1;
+ }
+ .c-1:hover .c-1-a p{
+    opacity: 1;
+ }
+
+ .c-2{
+    position: relative;
+ }
+
+ .c-2::after{
+    position: absolute;
+     content: '';
+    height: 1%;
+    width: 100%;
+    right: 10px;
+    left: 5px;
+    background: hsla(238, 50%, 22%, 0.647);
+    transition: 0.5s;
+    
+ }
+
+ .c-2:hover::after{
+   height: 100%;
+  
+ }
+  
+ .c-3{
+    position: relative;
+ }
+ .c-3::after{
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 0%;
+    right: 0px;
+    background:hsla(238, 50%, 22%, 0.647);
+    transition: 0.5s;
+ }
+ .c-3:hover::after{
+    width: 100%;
+ }

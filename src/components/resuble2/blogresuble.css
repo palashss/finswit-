@@ -1,0 +1,35 @@
+.card{
+    position: absolute;
+    border: none !important;
+    
+}
+.clon img{
+
+ width: 390px;
+ padding-bottom: 64px;
+
+}
+
+.clon h5{
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 400;
+    letter-spacing: 0%;
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 16px;
+   color: #282938;
+}
+.clon p{
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+    letter-spacing: 0%;
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 32px;
+    color: #282938b3;
+}
+.clon a{
+
+    font-size: 16px;
+    color: #282938;
+}

@@ -1,0 +1,24 @@
+.Menu_bg {
+  background-color: #1C1E53 !important;
+}
+.Menu_bg .nv a{
+    color: #ffff !important;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    padding: 0 22px !important;
+}
+.Menu_bg .but a{
+    border: 3px solid white;
+    padding: 10px 20px !important;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #ffff;
+    margin: 0 20px;
+}
+.Menu_bg .but a:hover {
+    background-color:#FCD980;
+    transition: .4s;
+    color: black;
+    border: 3px solid black;
+}

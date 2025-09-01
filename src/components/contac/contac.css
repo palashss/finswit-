@@ -1,0 +1,93 @@
+.contac{
+
+    padding-top: 128px;
+}
+
+    .contac .overlay{
+        height: 100%;
+        width: 100%;
+         background: #1C1E5380;
+         position: absolute;
+         top: 0;
+         left: -100%;
+         padding: 96px;
+         transition: .4s;
+    }
+    .cx{
+        position: relative;
+        overflow: hidden;
+    }
+    .cx h2{
+        color: white;
+        font-weight: 600;
+        font-family: "Maven Pro", sans-serif;
+        font-size: 54px;
+        line-height: 74px;
+    }
+    .cx p{
+        color: rgba(255, 255, 255, 0.676);
+        font-weight: 500;
+        font-family: "Maven Pro", sans-serif;
+        font-size: 16px;
+        line-height: 28px;
+        padding-top: 24px;
+       
+    }
+    .cx:hover .overlay{
+        left: 0;
+       
+    }
+
+
+
+.tow{
+    background: #1c1e53fb;
+    height: 691px;
+    padding-top: 96px;
+ 
+}
+
+.tow input{
+        width: 100%;
+        padding: 18px 32px;
+        background: transparent;
+        border: 1px solid rgb(255, 255, 255, 0.05);
+        margin: 16px 0px;
+        border-radius: 8px;
+        font-size: 18px;
+        color: white;
+        
+    }
+    .tow .hed h3{
+        font-size: 32px;
+        color: white;
+        font-family: "Poppins", sans-serif;
+        padding-bottom: 16px;
+
+   
+
+    }
+
+    .tow .hed p{
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 28px;
+         font-family: "Poppins", sans-serif;
+         letter-spacing: 0%;
+         padding-right: 96px;
+         color: rgba(255, 255, 255, 0.725);
+         padding-bottom: 40px;
+
+    }
+
+        .tow button{
+        width: 100%;
+        padding: 16px 150px;
+        background: #FCD980;
+        border-radius: 60px;
+        color: #1B1C2B;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: "Poppins", sans-serif;
+        margin-bottom: 2px;
+    }

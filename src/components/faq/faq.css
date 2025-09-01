@@ -1,0 +1,26 @@
+.faq{
+    padding-top: 128px;
+}
+.faq .faq_one h4{
+    font-size: 38px;
+    line-height: 56px;
+    font-weight: 600;
+   font-family: "Poppins", sans-serif;
+
+}
+.faq .faq_one a{
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 500;
+   font-family: "Poppins", sans-serif;
+   padding-top: 16px;
+
+}
+
+
+
+.Accordion.Header{
+    font-size: 24px !important;
+    font-weight: 500 !important;
+
+}

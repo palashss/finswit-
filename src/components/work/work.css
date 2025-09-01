@@ -1,0 +1,29 @@
+.py{
+    padding-top: 128px;
+    background: #F4F6FC
+}
+
+.py .work-prt h2{
+   font-size: 48px;
+   font-family: "Poppins", sans-serif;
+   font-weight: 600;
+   line-height: 64px;
+   color: #282938;
+
+}
+.py .work-prt p{
+   font-size: 16px;
+   font-family: "Poppins", sans-serif;
+   font-weight: 400;
+   line-height: 28px;
+   color: #282938;
+}
+
+.py .work-prt .bton a{
+    font-size: 18px;
+    color: #2505f2 !important;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+
+
+}
